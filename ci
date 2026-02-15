@@ -1,0 +1,11 @@
+const error400 = Object.assign(new Error("Bad Request"), {
+        response: { status: 400 },
+        isAxiosError: true,
+      })
+
+
+  for i in {1..5}; do
+  echo "--- Run $i ---"
+  npx ts-node src/index.ts --file leads.csv
+  echo ""
+done
